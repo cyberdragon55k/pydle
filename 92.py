@@ -1,0 +1,1 @@
+Give me the full problem statement for the LeetCode problem "3 Sum" (it is a premium/locked problem): the description, input/output format, 2–3 worked examples with explanations, and constraints. Do not give the solution yet.
